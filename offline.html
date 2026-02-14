@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CleanShare | Offline</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background: #101622;
+            color: #e2e8f0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            padding: 24px
+        }
+
+        .icon {
+            font-size: 64px;
+            margin-bottom: 24px;
+            opacity: .6
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px
+        }
+
+        p {
+            font-size: 16px;
+            color: #64748b;
+            max-width: 360px;
+            margin: 0 auto 32px;
+            line-height: 1.6
+        }
+
+        a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #135bec;
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: opacity .18s
+        }
+
+        a:hover {
+            opacity: .9
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <div class="icon">📡</div>
+        <h1>You're offline</h1>
+        <p>CleanShare needs a connection to clean links. Please check your internet and try again.</p>
+        <a href="/" onclick="window.location.reload();return false;">Try again</a>
+    </div>
+</body>
+
+</html>
